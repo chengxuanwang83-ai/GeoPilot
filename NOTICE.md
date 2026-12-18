@@ -1,6 +1,6 @@
 # Licensing and attribution
 
-GeoPilot original source and artwork © 2026 chengxuanwang83-ai, licensed under the [GNU General Public License, version 3 or later](LICENSE). No warranty is provided. This source release does not bundle Windows installers or Python runtimes.
+GeoPilot original source and artwork © 2026 chengxuanwang83-ai, licensed under the [GNU General Public License, version 3 or later](LICENSE). No warranty is provided. The source repository does not commit Windows installers or Python runtimes; prebuilt Windows x64 packages bundle the official Python 3.12.10 embeddable runtime and `ThirdPartyNotices.txt`.
 
 ## Adapted source
 

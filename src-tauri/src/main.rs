@@ -56,7 +56,7 @@ fn main() {
                 root.join(".venv/Scripts/python.exe")
             };
             let mut child = Command::new(interpreter)
-                .args(["-E", "-s", "-X", "utf8", "-u", "core.py"])
+                .args(["-E", "-s", "-B", "-X", "utf8", "-u", "core.py"])
                 .current_dir(root.join("backend"))
                 .creation_flags(0x08000000)
                 .stdin(Stdio::piped())

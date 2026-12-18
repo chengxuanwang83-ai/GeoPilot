@@ -1,3 +1,13 @@
+# GeoPilot v0.1.0-beta.2
+
+首个包含预编译安装包的 Windows x64 测试版，解压或安装后即可运行，默认使用虚拟设备。
+
+- 新增 Windows x64 便携版压缩包与当前用户 NSIS 安装包，内置官方 Python 3.12.10 嵌入式运行环境、依赖及 `ThirdPartyNotices.txt`。
+- 优化 Release 构建配置（开启 `strip = true` 与 `opt-level = 1`），并在启动 Python 时传入 `-B` 以避免生成 `.pyc` 字节码缓存。
+- 提供可复现的打包脚本（`packaging/`）并在首页补充中文下载入口与 SHA256 校验说明。
+
+Second beta release adding prebuilt Windows x64 portable ZIP and per-user NSIS installer packages bundling the official Python 3.12.10 embeddable runtime and `ThirdPartyNotices.txt`, release binary stripping, `-B` bytecode suppression, reproducible packaging scripts under `packaging/`, and direct download links in the README.
+
 # GeoPilot v0.1.0-beta.1
 
 首个公开源码测试版。Windows x64，中文界面，支持虚拟设备预演。请先阅读 [README](README.md) 再连接手机。

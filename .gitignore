@@ -28,3 +28,4 @@ GeoPilot.js
 *.txt
 !requirements-lock.txt
 !noble-LICENSE.txt
+release-work/
