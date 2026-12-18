@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)"><path d="M54 0H0V54" fill="none" stroke="#2a4669" stroke-width="2"/></pattern></defs>
+<rect width="1280" height="640" fill="#0c203c"/><rect width="1280" height="640" fill="url(#grid)"/>
+<path d="M802 -10Q773 125 912 240T971 659" stroke="#183e6d" stroke-width="94" fill="none"/>
+<path d="M640 650L770 480Q855 361 986 442T1173 341Q1250 140 1000 116Q945 112 919 195L891 269" stroke="#5be1c9" fill="none" stroke-width="15" stroke-linecap="round"/>
+<g fill="#1675fa" stroke="white" stroke-width="7"><circle cx="770" cy="480" r="14"/><circle cx="986" cy="442" r="14"/><circle cx="1000" cy="116" r="14"/></g>
+<circle cx="891" cy="269" r="68" fill="#1864ea" opacity=".42"/><circle cx="891" cy="269" r="35" fill="#1675fa" stroke="white" stroke-width="10"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="white"><text x="78" y="160" font-size="24" letter-spacing="6" fill="#5be1c9">WINDOWS  /  iOS</text><text x="70" y="312" font-weight="700" letter-spacing="-6" font-size="138">GeoPilot</text><text x="80" y="411" font-size="40" font-family="Microsoft YaHei,sans-serif">路线编辑与定位模拟</text><text x="80" y="533" font-size="25" fill="#a7c3e6">GPX   /   Route playback   /   Device testing</text></g></svg>
