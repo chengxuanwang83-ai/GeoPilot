@@ -1,3 +1,9 @@
+# GeoPilot v0.1.0-beta.3
+
+修复混合 GPX 文件将独立标记计入路线里程的问题。优先使用轨迹点（trkpt），其次使用路线点（rtept）。独立标记（wpt）在地图上用紫色显示，仅含标记的文件仍可按原方式导入。标记不会随轨迹导出。此前导入的错误路线请从原始 GPX 重新导入。
+
+Fix inflated distances in mixed GPX files. Track points take precedence over route points. Standalone waypoints appear as separate markers. Waypoint-only imports retain the previous behavior.
+
 # GeoPilot v0.1.0-beta.2
 
 首个包含预编译安装包的 Windows x64 测试版，解压或安装后即可运行，默认使用虚拟设备。

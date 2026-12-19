@@ -6,4 +6,4 @@
 
 安装版可在 Windows 设置 → 应用中卸载。便携版退出后可删除解压目录。卸载不会主动清除个人偏好。
 
-[使用和排错](https://github.com/chengxuanwang83-ai/GeoPilot/blob/v0.1.0-beta.2/docs/guide.md) · [对应源码与构建说明](https://github.com/chengxuanwang83-ai/GeoPilot/tree/v0.1.0-beta.2/packaging)
+[使用和排错](https://github.com/chengxuanwang83-ai/GeoPilot/blob/v0.1.0-beta.3/docs/guide.md) · [对应源码与构建说明](https://github.com/chengxuanwang83-ai/GeoPilot/tree/v0.1.0-beta.3/packaging)

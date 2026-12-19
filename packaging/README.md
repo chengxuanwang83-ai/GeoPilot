@@ -1,6 +1,6 @@
 # Windows x64 打包指南
 
-普通用户请直接下载 [安装版或便携版](https://github.com/chengxuanwang83-ai/GeoPilot/releases/tag/v0.1.0-beta.2)。下面的步骤供维护者从干净的源码目录构建。
+普通用户请直接下载 [安装版或便携版](https://github.com/chengxuanwang83-ai/GeoPilot/releases/tag/v0.1.0-beta.3)。下面的步骤供维护者从干净的源码目录构建。
 
 ## 准备
 

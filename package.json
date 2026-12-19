@@ -1,6 +1,6 @@
 {
   "name": "geopilot",
-  "version": "0.1.0-beta.2",
+  "version": "0.1.0-beta.3",
   "description": "Windows route editor and iOS location simulator · 校园跑路线模拟与定位测试",
   "scripts": {
     "test": ".venv\\Scripts\\python.exe -m unittest discover -s backend",

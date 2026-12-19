@@ -10,11 +10,11 @@ Map by [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openma
 
 ## Download (Windows x64)
 
-Download prebuilt packages from the [v0.1.0-beta.2 release](https://github.com/chengxuanwang83-ai/GeoPilot/releases/tag/v0.1.0-beta.2):
+Download prebuilt packages from the [v0.1.0-beta.3 release](https://github.com/chengxuanwang83-ai/GeoPilot/releases/tag/v0.1.0-beta.3):
 
-- Installer: [GeoPilot-0.1.0-beta.2-win-x64-setup.exe](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.2/GeoPilot-0.1.0-beta.2-win-x64-setup.exe) (per-user install, Start Menu shortcut, uninstall via Windows Settings)
-- Portable ZIP: [GeoPilot-0.1.0-beta.2-win-x64-portable.zip](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.2/GeoPilot-0.1.0-beta.2-win-x64-portable.zip) (extract to a short path and run `GeoPilot.exe`)
-- Checksums: [SHA256SUMS.txt](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.2/SHA256SUMS.txt)
+- Installer: [GeoPilot-0.1.0-beta.3-win-x64-setup.exe](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.3/GeoPilot-0.1.0-beta.3-win-x64-setup.exe) (per-user install, Start Menu shortcut, uninstall via Windows Settings)
+- Portable ZIP: [GeoPilot-0.1.0-beta.3-win-x64-portable.zip](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.3/GeoPilot-0.1.0-beta.3-win-x64-portable.zip) (extract to a short path and run `GeoPilot.exe`)
+- Checksums: [SHA256SUMS.txt](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.3/SHA256SUMS.txt)
 
 No separate Python, Node.js, or Rust installation is required (only Windows x64 and Microsoft Edge WebView2 Runtime). Binaries are unsigned; verify SHA256 before running. See [packaging/README.md](packaging/README.md) for reproducible packaging steps.
 

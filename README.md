@@ -6,7 +6,7 @@
 
 在 Windows 上画一条路线，用方向键移动，或导入 GPX 回放。GeoPilot 支持在电脑里预演，也可以通过 USB 连接开启开发者模式的 iPhone，测试自己的定位应用。
 
-**v0.1.0-beta.2 · Windows x64 · 预编译测试版**。界面为中文。首次启动使用虚拟设备，不会自动修改手机定位。提供免配置安装版与便携版，也支持从源码自行构建。
+**v0.1.0-beta.3 · Windows x64 · 预编译测试版**。界面为中文。首次启动使用虚拟设备，不会自动修改手机定位。提供免配置安装版与便携版，也支持从源码自行构建。
 
 ![虚拟设备在巴黎示例地图上编辑一条椭圆路线](docs/preview.png)
 
@@ -14,11 +14,11 @@
 
 ## 下载与安装（Windows x64）
 
-前往 [v0.1.0-beta.2 发布页](https://github.com/chengxuanwang83-ai/GeoPilot/releases/tag/v0.1.0-beta.2) 或直接下载以下文件：
+前往 [v0.1.0-beta.3 发布页](https://github.com/chengxuanwang83-ai/GeoPilot/releases/tag/v0.1.0-beta.3) 或直接下载以下文件：
 
-- **安装版（推荐）**：[GeoPilot-0.1.0-beta.2-win-x64-setup.exe](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.2/GeoPilot-0.1.0-beta.2-win-x64-setup.exe) — 当前用户安装，自动创建开始菜单快捷方式，可在「Windows 设置 → 应用」中卸载。
-- **便携版**：[GeoPilot-0.1.0-beta.2-win-x64-portable.zip](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.2/GeoPilot-0.1.0-beta.2-win-x64-portable.zip) — 解压到短路径后，双击 `GeoPilot.exe` 运行。
-- **校验文件**：[SHA256SUMS.txt](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.2/SHA256SUMS.txt)
+- **安装版（推荐）**：[GeoPilot-0.1.0-beta.3-win-x64-setup.exe](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.3/GeoPilot-0.1.0-beta.3-win-x64-setup.exe) — 当前用户安装，自动创建开始菜单快捷方式，可在「Windows 设置 → 应用」中卸载。
+- **便携版**：[GeoPilot-0.1.0-beta.3-win-x64-portable.zip](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.3/GeoPilot-0.1.0-beta.3-win-x64-portable.zip) — 解压到短路径后，双击 `GeoPilot.exe` 运行。
+- **校验文件**：[SHA256SUMS.txt](https://github.com/chengxuanwang83-ai/GeoPilot/releases/download/v0.1.0-beta.3/SHA256SUMS.txt)
 
 无需另装 Python、Node.js 或 Rust，仅需 Windows x64 与 Microsoft Edge WebView2 运行时。安装包未做商业代码签名，如遇 Windows SmartScreen 提示，请核对 SHA256 校验值后决定是否运行。
 

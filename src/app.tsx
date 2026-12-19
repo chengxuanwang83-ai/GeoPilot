@@ -94,6 +94,7 @@ function App() {
       })),
     ),
     [busy, U] = useState(false);
+  const [waypoints, setWaypoints] = useState<P[]>([]);
   const pressed = useRef(new Map<string, number>());
   const [motion, setMotion] = useState<P>([0, 0]);
   const map = useRef<L.Map>(null),
@@ -122,6 +123,7 @@ function App() {
       });
   }
   function route(pts: P[], laps = 1, focus = false) {
+    if (focus || !pts.length) setWaypoints([]);
     fit.current = focus;
     send("route", pts, { laps });
   }
@@ -314,6 +316,13 @@ function App() {
       fit.current = false;
     }
     if (mode === 0 && ps.length) {
+      for (const point of waypoints) {
+        L.circleMarker(point, {
+          className: "gpx-waypoint", radius: 6, weight: 2,
+          color: "#fff", fillColor: "#ae54ca", fillOpacity: 1,
+          bubblingMouseEvents: false,
+        }).bindTooltip("GPX 独立标记 · 不计入里程").addTo(g);
+      }
       L.polyline(ps, { color: "white", weight: 9, opacity: 0.9 }).addTo(g);
       const line = L.polyline(ps, {
         color: "#1466ed",
@@ -373,7 +382,7 @@ function App() {
       L.marker(target, {
         icon: L.divIcon({ className: "target", iconSize: [22, 22] }),
       }).addTo(g);
-  }, [s?.rev, mode, target, moving]);
+  }, [s?.rev, mode, target, moving, waypoints]);
   useEffect(() => {
     if (!s) return;
     if (!s.last) {
@@ -431,13 +440,25 @@ function App() {
     fit.current = true;
     if (f.name.toLowerCase().endsWith(".gpx")) {
       const doc = new DOMParser().parseFromString(txt, "text/xml");
-      const pts = [...doc.querySelectorAll("trkpt,rtept,wpt")].map(
-        (p) =>
-          [Number(p.getAttribute("lat")), Number(p.getAttribute("lon"))] as P,
-      );
-      if (pts.length) route(pts, 1, true);
-      else N("未找到 GPX 坐标");
-    } else send("import", txt);
+      const track = [...doc.getElementsByTagNameNS("*", "trkpt")];
+      const planned = [...doc.getElementsByTagNameNS("*", "rtept")];
+      const marks = [...doc.getElementsByTagNameNS("*", "wpt")];
+      const nodes = track.length ? track : planned.length ? planned : marks;
+      if (!nodes.length) return N("未找到 GPX 坐标");
+      const coords = (p: Element): P => {
+        const value = (key: string) => Number(p.getAttribute(key)?.trim() || NaN);
+        return [value("lat"), value("lon")];
+      };
+      const valid = ([lat, lon]: P) => Math.abs(lat) <= 85 && Math.abs(lon) <= 180;
+      const pts = nodes.map(coords);
+      if (pts.length > 10000 || !pts.every(valid))
+        return N("GPX 路线坐标无效或超过 10000 个节点");
+      route(pts, 1, true);
+      if (nodes !== marks) setWaypoints(marks.map(coords).filter(valid));
+    } else {
+      setWaypoints([]);
+      send("import", txt);
+    }
   }
   function download() {
     let a = document.createElement("a");
@@ -820,6 +841,7 @@ function App() {
                     disabled={moving}
                     onClick={() => {
                       fit.current = true;
+                      setWaypoints([]);
                       send("sample");
                     }}
                   >

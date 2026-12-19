@@ -167,6 +167,27 @@ try {
     ),
   });
   await wait((s) => s.points.length === 3);
+  const importGPX = async (xml, lat) => {
+    await p.locator("input[type=file]").setInputFiles({
+      name: "mixed.gpx",
+      mimeType: "application/gpx+xml",
+      buffer: Buffer.from('<gpx xmlns="http://www.topografix.com/GPX/1/1">' + xml + '</gpx>'),
+    });
+    await wait((s) => s.points.at(-1)?.[0] === lat);
+    return JSON.parse(state);
+  };
+  const mark = '<wpt lat="29.9" lon="120"/>';
+  const planned = '<rte><rtept lat="31" lon="120"/><rtept lat="31.001" lon="120"/></rte>';
+  const track = '<trk><trkseg><trkpt lat="30" lon="120"/><trkpt lat="30.001" lon="120"/></trkseg></trk>';
+  const mixed = await importGPX(mark + track, 30.001);
+  assert.equal(mixed.points.length, 2);
+  assert(Math.abs(mixed.length - 111.195) < 0.01);
+  await p.locator(".gpx-waypoint").waitFor({ state: "attached" });
+  assert.equal((await importGPX(mark + planned, 31.001)).points.length, 2);
+  assert.deepEqual((await importGPX(planned + track, 30.001)).points, mixed.points);
+  await p.locator(".gpx-waypoint").waitFor({ state: "detached" });
+  assert.deepEqual((await importGPX(mark, 29.9)).points, [[29.9, 120]]);
+  console.log("PASS mixed GPX, route priority and standalone waypoints", mixed.length);
   await click("定点");
   await p.locator("form input").fill("37.444335, 282.524414");
   await click("前往");
